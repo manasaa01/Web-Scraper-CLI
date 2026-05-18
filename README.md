@@ -1,25 +1,66 @@
-# Web Scraper CLI
+# 🚀 Web Scraper CLI
 
-Small end-to-end starter project for driving a Playwright browser from a terminal-style UI.
+A full-stack browser automation and web scraping platform built using Python, FastAPI, Playwright, and React.
 
-## Stack
+A web scraper is a tool that allows you to navigate a website through code, and in the process, capture information from the presented web pages.
 
-- Backend: FastAPI + Playwright
-- Frontend: React + Vite
+As part of the last backend project of this list, you’ll be implementing your very own web scraper CLI tool. This tool will take input from the user with a list of preset commands, such as:
 
+    show code: to list the HTML code of the current page.
+
+    navigate: to open a new URL
+
+    capture: this will return a subsection of the HTML of the current page using the CSS selector you specify.
+
+    click on: this command will trigger a click on a particular HTML element using a CSS selector provided.
+
+<img width="907" height="469" alt="image" src="https://github.com/user-attachments/assets/043cbbfb-efbe-41b5-9c66-d0537bd05184" />
+
+
+---
+
+# ✨ Features
+
+## Core Features
+
+- 🌐 Navigate to any website
+- 📄 View full HTML source
+- 🎯 Capture elements using CSS selectors
+- 🖱️ Click buttons and links automatically
+- 📝 Extract text content
+- 📸 Take screenshots
+- 🔄 Persistent browser sessions
+- 💻 Interactive terminal interface
+- 
 ## Project structure
 
-```text
-backend/
-  app/
-    main.py
-    models/
-    routes/
-    services/
-frontend/
-  src/
-README.md
-```
+web-scraper-cli/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── utils/
+│   │
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── terminal/
+│   │   ├── pages/
+│   │   ├── api/
+│   │   └── App.jsx
+│   │
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+
+
 
 ## Backend setup
 
