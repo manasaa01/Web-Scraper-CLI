@@ -32,8 +32,10 @@ As part of the last backend project of this list, you’ll be implementing your 
 - 🔄 Persistent browser sessions
 - 💻 Interactive terminal interface
 - 
-## Project structure
 
+# Project Structure
+
+```text
 web-scraper-cli/
 │
 ├── backend/
@@ -59,7 +61,7 @@ web-scraper-cli/
 │   └── vite.config.js
 │
 └── README.md
-
+```
 
 
 ## Backend setup
